@@ -1,6 +1,6 @@
 # aeuxglobal_ecoplastic_dashboard
 
-Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA)
+Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA) · [Portofolio](https://porto.laluarif.site/)
 
 **[Buka demo AeuxGlobal EcoPlastic](https://laluarifta.github.io/aeuxglobal_ecoplastic_dashboard/)** — pilih **Analytics** untuk menjelajahi data lingkungan contoh.
 
