@@ -1,6 +1,11 @@
 # aeuxglobal_ecoplastic_dashboard
+
+**[Buka demo AeuxGlobal EcoPlastic](https://laluarifta.github.io/aeuxglobal_ecoplastic_dashboard/)** — pilih **Analytics** untuk menjelajahi data lingkungan contoh.
+
 <p align="center">
-  <img src="assets/preview.png" alt="Dashboard Preview" width="900"/>
+  <a href="https://laluarifta.github.io/aeuxglobal_ecoplastic_dashboard/">
+    <img src="assets/preview.png" alt="Dashboard Preview" width="900"/>
+  </a>
 </p>
 
 
